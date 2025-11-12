@@ -1,5 +1,11 @@
 # @kristall/nexum
 
+## 1.5.5
+
+### Patch Changes
+
+- feat: add text response when parsing fails
+
 ## 1.5.4
 
 ### Patch Changes
